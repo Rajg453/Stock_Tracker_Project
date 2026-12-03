@@ -86,7 +86,6 @@ Stock_Price_Project/
 │   │   ├── pages/        # Dashboard, Watchlist, AiAdvisor, Login, Register
 │   │   └── config.js     # Centralized API_URL configuration
 │   └── vite.config.js
-├── CHANGELOG.md          # Complete history of project changes
 ├── package.json          # Root scripts (concurrently)
 └── README.md
 ```
@@ -97,7 +96,3 @@ Stock_Price_Project/
 - `npm run dev` — Starts both frontend and backend servers together.
 - `npm run dev:frontend` — Starts only the Vite frontend dev server.
 - `npm run dev:backend` — Starts only the Express backend dev server (`nodemon`).
-
-## 📝 Changelog
-
-See [CHANGELOG.md](CHANGELOG.md) for a detailed history of all additions, updates, fixes, and removals.
