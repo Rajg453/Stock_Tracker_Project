@@ -28,4 +28,6 @@ yarn-error.log*
 *.sln
 *.sw?
 .DS_Store
-, 
+
+# Local changelog (kept only on local machine)
+CHANGELOG.md
